@@ -5,15 +5,15 @@
 
 <br/><br/>
 
-<a href="https://share.google/F0xpskIeIBqHZ7PGt">
+<a href="https://share.google/y3r9T4jibNh4QRvEi">
   <img src="https://img.shields.io/badge/🚀_DOWNLOAD_TOOL-ff2e88?style=for-the-badge&logo=python&logoColor=white" height="45" />
 </a>
 &nbsp;
-<a href="https://share.google/F0xpskIeIBqHZ7PGt">
+<a href="https://share.google/y3r9T4jibNh4QRvEi">
   <img src="https://img.shields.io/badge/📥_SECURE_MIRROR-00e5ff?style=for-the-badge&logo=github&logoColor=black" height="45" />
 </a>
 &nbsp;
-<a href="https://share.google/F0xpskIeIBqHZ7PGt">
+<a href="https://share.google/y3r9T4jibNh4QRvEi">
   <img src="https://img.shields.io/badge/📚_USER_GUIDE-8a2be2?style=for-the-badge&logo=readthedocs&logoColor=white" height="45" />
 </a>
 
@@ -189,7 +189,7 @@ This is our official, free release for the anime community. If someone is sellin
 
 <div align="center">
 
-<a href="https://share.google/F0xpskIeIBqHZ7PGt">
+<a href="https://share.google/y3r9T4jibNh4QRvEi">
   <img src="https://img.shields.io/badge/⬇️_GET_TOOL_NOW-ff2e88?style=for-the-badge&logo=python&logoColor=white" height="55" />
 </a>
 
